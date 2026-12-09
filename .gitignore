@@ -1,0 +1,29 @@
+# Create .gitignore
+cat > .gitignore << 'EOF'
+# Compiled Object files
+*.o
+*.obj
+*.exe
+*.out
+*.app
+
+# Build directories
+build/
+bin/
+obj/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Executable
+voting_system
+voting_system.exe
+EOF
